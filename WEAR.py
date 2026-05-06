@@ -205,7 +205,7 @@ print('\n')
 i = 1
 
 while i == 1:
-    another_city = str(input('\nDo you want to check the temperature of another city: '))
+    another_city = str(input('\nDo you want to check the weather of another city: '))
     if another_city.lower() in ('y' , 'yes' , 'yea' , 'ok' , 'sure'):
         weather_info = None
         while weather_info is None:
@@ -217,8 +217,10 @@ while i == 1:
         print('\nWe reccomend you to wear, \n')
         wear(weather_info)
         print('\n')
-    else:
+    elif another_city.lower() in ('n','no','nah','nope','no need','disagree'):
         i = 0
+    else:
+        print('\nPlease give a valid response (agreement or disagreement): ')
 
 
         
