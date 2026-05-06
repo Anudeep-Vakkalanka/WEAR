@@ -206,7 +206,7 @@ i = 1
 
 while i == 1:
     another_city = str(input('\nDo you want to check the weather of another city: '))
-    if another_city.lower() in ('y' , 'yes' , 'yea' , 'ok' , 'sure'):
+    if another_city.lower() in ('y' , 'yes' , 'yea' , 'ok' , 'sure','agree'):
         weather_info = None
         while weather_info is None:
             city_name = str(input('Please enter the name of your city: '))
